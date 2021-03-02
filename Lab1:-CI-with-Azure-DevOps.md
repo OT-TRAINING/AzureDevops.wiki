@@ -3,15 +3,33 @@
 ## Introduction
 > 
 <p>
+Term **CI** Stands For _Continuous Integration_ defined as process of merging all the developer’s code to a central location and validating each one of their merges with an automated build and test.
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/continuous-integration-img1.jpg)
+
+
 In This Lab, We Will Try To Create a CI Pipeline In Azure DevOps Which Solve The Problems Of Manual Creation of Software Development Practice Where Developers Regularly Push Their Code Changes Into a Central Repository, After Which Automated Builds And Tests Are Run.
-Term **CI** Stands For _Continuous Integration_ 
 
-### **Consider Azure DevOps and CI/CD processes for**:
+* Create an Organization
+* Create a Project
+* Create GitHub Service Connection
+* Create a Pipeline
+* Run a job using maven to make build
+
+
+
+### **Consider Azure DevOps and CI processes for**:
+* Merging of all the Developers code to the main line,
+* Triggering a build,
+* Compiling the code and making a build
+* Carrying out the unit test
 * Accelerating application development lifecycles.
-* Building quality and consistency into an automated build and release process.
-* Increasing application stability and uptime.
+* Building quality and consistency into an automated build process.
 
-## Prerequisites
+
+## Before You Begin
+> 
+### Prerequisites
 
 * You must have an existing Azure account. If you don't have an Azure subscription, create a free account before you begin.
 * You must sign up for an Azure DevOps organization. For more information
@@ -65,7 +83,7 @@ Now You Can Sign in Or Create a New Account Using The Portal
 
 
 ### In The Pipeline Section, 
-We Can Make Our Own Service Connection For GitHub Using Below Settings
+### We Can Make Our Own Service Connection For GitHub Using Below Settings
 
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_6.png)
