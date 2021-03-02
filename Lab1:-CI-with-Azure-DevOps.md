@@ -50,10 +50,22 @@ Now You Can Sign in Or Create a New Account Using The Portal
 ***
 
 
-### We Can Make Our Own Service Connection For GitHub
+### In The Pipeline Section, 
+We Can Make Our Own Service Connection For GitHub Using Below Settings
 
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_6.png)
+
+
+***
+
+
+### At Next Step, We Will Create a Pipeline
+### At Bottom You Will Find Switch To "**Use the classic editor**"
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_7.png)
+
+***
 
 
 </p>
