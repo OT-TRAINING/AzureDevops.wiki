@@ -1,6 +1,20 @@
 # CI with Azure DevOps
+> 
+## Introduction
+> 
 <p>
-We are going to show CI in Azure Cloud, Only you need to follow some easy steps
+In This Lab, We Will Try To Create a CI Pipeline In Azure DevOps Which Solve The Problems Of Manual Creation of Software Development Practice Where Developers Regularly Push Their Code Changes Into a Central Repository, After Which Automated Builds And Tests Are Run.
+Term **CI** Stands For _Continuous Integration_ 
+
+### **Consider Azure DevOps and CI/CD processes for**:
+* Accelerating application development lifecycles.
+* Building quality and consistency into an automated build and release process.
+* Increasing application stability and uptime.
+
+## Prerequisites
+
+* You must have an existing Azure account. If you don't have an Azure subscription, create a free account before you begin.
+* You must sign up for an Azure DevOps organization. For more information
 
 To Use Azure DevOps Portal, [**ClickHere**](https://azure.microsoft.com/en-us/services/devops/) or Go to https://azure.microsoft.com/en-us/services/devops/
 
