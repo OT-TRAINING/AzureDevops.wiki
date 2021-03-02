@@ -40,5 +40,20 @@ Now You Can Sign in Or Create a New Account Using The Portal
 
 ***
 
+### Move To Repos --> Files To Add Codes Or You Can Import
+
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_5.png)
+
+
+
+***
+
+
+### We Can Make Our Own Service Connection For GitHub
+
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_6.png)
+
 
 </p>
