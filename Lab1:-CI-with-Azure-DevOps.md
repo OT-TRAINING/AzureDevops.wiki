@@ -23,7 +23,7 @@ Now You Can Sign in Or Create a New Account Using The Portal
 ***
 
 
-### Here You can Put Your DevOps Organization as Below:
+### Here You can Put Your DevOps Organization as Below: ( In One Organization You Can Create Multiple Projects )
 
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_3.png)
