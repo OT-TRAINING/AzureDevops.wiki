@@ -78,7 +78,7 @@ We Can Make Our Own Service Connection For GitHub Using Below Settings
 
 ***
 
-### Click On Plus Icon and Select Maven, Rename Display Name to "_Build_" and Select Path Of POM.xml From Your Source Code
+### Click On Plus Icon and Select Maven, Rename Display Name to "_Build_" and Select Path of POM.xml From Your Source Code
 
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_10.png)
