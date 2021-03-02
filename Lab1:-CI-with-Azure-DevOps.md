@@ -61,11 +61,55 @@ We Can Make Our Own Service Connection For GitHub Using Below Settings
 
 
 ### At Next Step, We Will Create a Pipeline
-### At Bottom You Will Find Switch To "**Use the classic editor**"
+### At Bottom You Will Find Switch To "**_Use the classic editor_**" After Selecting Repos Click Continue
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_7.png)
 
 ***
+
+### Continue With Empty Job, You Will Get Screen Same As Below:
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_8.png)
+
+### Then After, Screen Will Appear Same As Below, Select Agent Specification As Per Your Choice [Here Ubuntu 18.04]
+
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_9.png)
+
+***
+
+### Click On Plus Icon and Select Maven, Rename Display Name to "_Build_" and Select Path Of POM.xml From Your Source Code
+
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_10.png)
+
+***
+
+### Now Your Screen Should Looks Like Below:
+
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_11.png)
+
+
+### At Next Step, Save and Click Queue, You Will Get Same as Below:
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_12.png)
+
+***
+
+### After Run You Will Redirect To Page Similar as Below:
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_13.png)
+
+***
+
+### Now Click On Agent Job1 To View Outputs of Running Job:
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_14.png)
+
+
+## Now You Have Successfully Build a Job 
+
 
 
 </p>
