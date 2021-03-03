@@ -104,6 +104,8 @@ Now You Can Sign in Or Create a New Account Using The Portal
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_8.png)
 
+***
+
 ### Then After, Screen Will Appear Same As Below, Select Agent Specification As Per Your Choice [Here Ubuntu 18.04]
 
 
@@ -122,6 +124,8 @@ Now You Can Sign in Or Create a New Account Using The Portal
 
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab1img_11.png)
+
+***
 
 
 ### At Next Step, Save and Click Queue, You Will Get Same as Below:
