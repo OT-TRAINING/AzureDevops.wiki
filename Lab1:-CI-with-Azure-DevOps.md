@@ -3,6 +3,7 @@
 ## Introduction
 > 
 <p>
+
 Term **CI** Stands For _Continuous Integration_ defined as process of merging all the developer’s code to a central location and validating each one of their merges with an automated build and test.
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/continuous-integration-img1.jpg)
