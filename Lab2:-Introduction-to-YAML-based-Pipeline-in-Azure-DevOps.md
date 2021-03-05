@@ -29,7 +29,7 @@ In this lab, we will be discussing about how to create build pipeline using YAML
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_Pre3.png)
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_Pre4.png)
-e 
+
 <p> As Now we have successfully imported the repository, Now it's time to create one basic pipeline to perform the same task we perform in previous lab by using YAML. </p>
 
 **Follow the Steps Below to reach at that section**
