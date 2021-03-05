@@ -102,6 +102,10 @@ steps:
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_9.png)
 
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_10.png)
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_11.png)
+
 **This will be end of out second lab.**
 
 <p> In next lab, we will be working on securing our Pipeline, Using variables and also will be publishing the artifacts in Azure Artifacts feed. </p>
