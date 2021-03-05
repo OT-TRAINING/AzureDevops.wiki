@@ -11,6 +11,8 @@
 
 **Step3: click on 'Connect to Feed'--> Select 'Maven' and update POM.xml and settings.xml accordingly.**
 
+<p> Now, generate Personal Access Token as well </p>
+
 NOTE: While generating the PAT token, don't hard code the value into 'settings.xml' file. Instead, use a variable for the same.
 
 **Step4: Now we have to store settings.xml file under 'Secure Files' section in Libraries.**
