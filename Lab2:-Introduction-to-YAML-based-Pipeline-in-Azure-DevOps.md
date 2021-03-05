@@ -93,3 +93,15 @@ steps:
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_7.png)
 
+
+**Step9: Now run the pipeline**
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_8.png)
+
+**Step10: After completion of pipeline we can see that Artifact has been published in pipeline only.**
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_9.png)
+
+**This will be end of out second lab.**
+
+<p> In next lab, we will be working on securing our Pipeline, Using variables and also will be publishing the artifacts in Azure Artifacts feed. </p>
