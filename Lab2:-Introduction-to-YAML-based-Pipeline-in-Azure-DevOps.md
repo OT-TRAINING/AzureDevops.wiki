@@ -12,6 +12,21 @@ In this lab, we will be discussing about how to create build pipeline using YAML
 
 ## Let's Begin 
 
+<p> This time we will be using Azure Repo as version control instead of GITHub. </p>
+
+<p> It means that first we need to setup Azure repository by following below steps. </p>
+
+**Step1: Go to the "Repos" section in Azure DevOps Portal and click on "Import" button under "Import a repository" section**
+
+![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/Lab2_Pre1.jpg)
+
+**Step2: Enter the [repo link](https://github.com/OT-TRAINING/AzureDevops.git) that we want to Us bue**
+
+**Step3: After clicking on Import button we should be able to import the repository.**
+
+
+
+
 <p> Now we have to reach to the section where we will be getting option to write YAML code instead of classic editor. </p>
 
 **Follow the Steps Below to reach at that section**
