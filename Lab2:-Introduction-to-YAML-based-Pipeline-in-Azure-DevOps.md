@@ -50,7 +50,7 @@ In this lab, we will be discussing about how to create build pipeline using YAML
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_5.png)
 
-**Step7: Now we will reach at section where we will see sample YAML pipeline. We suggest you to read the pipeline once and try to understad what is mentioned here.**
+**Step7: Now we will reach at section where we will see sample YAML pipeline. We suggest you to read the pipeline once and try to understand what is mentioned here.**
 
 ![](https://github.com/OT-TRAINING/AzureDevops/blob/images/images/lab2_6.png)
 
